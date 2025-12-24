@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Praveen Choudhary 👋
 
-<!--
-**Praveen-163/Praveen-163** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Science undergrad at **IIT Madras** and an aspiring Actuary.
+I function like a binary engine: I code when I'm obsessed, or I'm optimizing for efficiency.
 
-Here are some ideas to get you started:
+- 🔭 **I’m currently working on:**
+    - Visualizing Mathematics using **Python & Manim** (3b1b style).
+    - Data Science Foundation @ IITM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **I’m currently learning:**
+    - SQL & Database Management.
+    - Actuarial Statistics.
+
+- 🛠 **My Tech Stack:**
+    - **Languages:** Python (loops, functions), SQL.
+    - **Tools:** VS Code, Excel (Advanced), DaVinci Resolve.
+    - **Interests:** Number Theory, Gen AI, Quantitative Analysis.
+
+- ⚡ **Fun fact:**
+    - I believe *Everything is a Drag*, but I do it anyway if the math is beautiful.
