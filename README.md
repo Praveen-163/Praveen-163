@@ -19,4 +19,3 @@ I am currently exploring different fields and I will build projects and upload h
 
 -   **My strengths:**
     - I am passionate and I've figured out how to deal with college work and get time for myself to work on projects.
-    - also I've no weakness coz it's still not over I am constantly learning.
