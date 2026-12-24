@@ -5,6 +5,7 @@ I am currently exploring different fields and I will build projects and upload h
 
 - 🔭 **I’m currently working on:**
     - A defense project will be uploading more details soon...
+    - Also building a learning platform with AI leverage working on it. 
     - Data Science Diploma @ IITM.
 
 - 🌱 **I’m currently learning:**
